@@ -125,27 +125,38 @@ The Target Platform Architecture presents the long-term vision for the M&M OneCo
 
 
    
-## Project Structure
+# Project Structure
 
 ```text
 mm-onecore-ai-platform/
 │
-├── analytics_app/          # Business Intelligence & Analytics Agent
-├── app/                    # Shared application logic
-├── app_utils/              # Common utilities and helper functions
-├── billing_app/            # Billing & Invoice Agent
-├── operations_app/         # Operations Management Agent
-├── quotation_app/          # Quotation Generation Agent
-├── support_app/            # Customer Support Agent
-├── tests/                  # Unit and Integration Tests
+├── app/                          # Main application
+│   ├── agent.py                  # Customer Intake Agent
+│   ├── tools.py                  # Shared business logic and database operations
+│   ├── validation.py             # Input validation
+│   ├── fast_api_app.py           # FastAPI application
+│   └── app_utils/                # Shared utility modules
+│       ├── telemetry.py
+│       └── typing.py
 │
-├── bookings.db             # SQLite database
-├── pricing.json            # Pricing configuration
-├── README.md               # Project documentation
-├── DEVELOPMENT.md          # Development guide
-├── Dockerfile              # Docker configuration
-├── pyproject.toml          # Project dependencies
-└── agents-cli-manifest.yaml # Google ADK configuration
+├── analytics_app/                # Business Intelligence & Analytics Agent
+├── billing_app/                  # Billing & Invoice Agent
+├── operations_app/               # Operations Management Agent
+├── quotation_app/                # Quotation Generation Agent
+├── support_app/                  # Customer Support Agent
+│
+├── tests/                        # Unit, Integration and Evaluation tests
+│
+├── images/                       # Architecture diagrams
+│
+├── bookings.db                   # SQLite database
+├── pricing.json                  # Pricing configuration
+├── README.md                     # Project documentation
+├── DEVELOPMENT.md                # Development guide
+├── Dockerfile                    # Docker configuration
+├── pyproject.toml                # Project dependencies
+├── agents-cli-manifest.yaml      # Google ADK configuration
+└── uv.lock                       # Dependency lock file
 ```
 
 
