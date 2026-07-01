@@ -1,0 +1,53 @@
+{
+  "moving": {
+    "base_fee": 80,
+    "per_km": 1.2,
+    "worker_fee": 35,
+    "floor_fee": 15,
+    "no_elevator_fee": 20,
+    "fragile_items_fee": 25
+  },
+
+  "cleaning": {
+    "base_fee": 70,
+    "per_size_unit": 0.40,
+    "deep_cleaning_fee": 60
+  },
+
+  "kitchen_installation": {
+    "base_fee": 250,
+    "custom_kitchen_fee": 150,
+    "old_kitchen_removal_fee": 120
+  },
+
+  "furniture_assembly": {
+    "base_fee": 60,
+    "per_item_fee": 20,
+    "large_item_fee": 15
+  },
+
+  "painting": {
+    "base_fee": 120,
+    "per_room_fee": 70
+  },
+
+  "plumbing": {
+    "base_fee": 90,
+    "emergency_fee": 60
+  },
+
+  "electrical": {
+    "base_fee": 100,
+    "emergency_fee": 70
+  },
+
+  "discounts": {
+    "student": 10,
+    "family": 15
+  },
+
+  "tax": {
+    "enabled": true,
+    "vat_percentage": 19
+  }
+}
